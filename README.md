@@ -12,7 +12,7 @@ Application Python permettant de calculer la moyenne et le résultat des étudia
 ## Installation
 Cloner le dépôt :
 ```bash
-git clone URL_DU_DEPOT
+git clone https://github.com/YOUCHI369/gestion_etudiants.git
 ```
 
 Accéder au projet :
